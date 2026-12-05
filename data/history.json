@@ -1,29 +1,5 @@
 [
   {
-    "ts": 1786603196833,
-    "pp": 0,
-    "market": {
-      "Quartz Point": 132604,
-      "Chalcedony Point": 131984,
-      "Basalt Point": 115027,
-      "Quartzite Point": 122989,
-      "Chert Point": 126415,
-      "Obsidian Point": 137992,
-      "Dahlia": 2359,
-      "Orchid": 3879,
-      "African Violet": 49003,
-      "Cherry Blossom": 41965,
-      "Peony": 49025
-    },
-    "bazaar": {
-      "Chalcedony Point": 133100,
-      "Orchid": 3800,
-      "Cherry Blossom": 42500,
-      "Peony": 50150
-    },
-    "source": "github"
-  },
-  {
     "ts": 1786610404490,
     "pp": 31068,
     "market": {
@@ -42366,6 +42342,44 @@
   {
     "ts": 1796455843530,
     "pp": 27483,
+    "market": {
+      "Quartz Point": 179970,
+      "Chalcedony Point": 117721,
+      "Basalt Point": 124202,
+      "Quartzite Point": 168504,
+      "Chert Point": 130785,
+      "Obsidian Point": 127053,
+      "Dahlia": 2812,
+      "Orchid": 3849,
+      "African Violet": 59622,
+      "Cherry Blossom": 40668,
+      "Peony": 54697,
+      "Ceibo Flower": 30710,
+      "Edelweiss": 15032,
+      "Crocus": 5583,
+      "Heather": 35337,
+      "Tribulus Omanense": 65599,
+      "Banana Orchid": 8816,
+      "Sheep Plushie": 494,
+      "Teddy Bear Plushie": 487,
+      "Kitten Plushie": 505,
+      "Jaguar Plushie": 14747,
+      "Wolverine Plushie": 4828,
+      "Nessie Plushie": 30066,
+      "Red Fox Plushie": 32746,
+      "Monkey Plushie": 32171,
+      "Chamois Plushie": 15332,
+      "Panda Plushie": 51458,
+      "Lion Plushie": 60570,
+      "Camel Plushie": 73753,
+      "Stingray Plushie": 5601
+    },
+    "bazaar": {},
+    "source": "github"
+  },
+  {
+    "ts": 1796490341041,
+    "pp": 33409,
     "market": {
       "Quartz Point": 179970,
       "Chalcedony Point": 117721,
